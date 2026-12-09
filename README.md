@@ -1,115 +1,203 @@
-<h1 align="center">👋 Hello, I'm Goutam Maity</h1>
-<h3 align="center">🚀 MERN Stack Developer | React Specialist | AI/ML Student</h3>
+# 👋 Hi, I'm Goutam Maity
+
+### Software Engineer | Full-Stack Developer | Flutter Developer
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="220" height="120" alt="Coding Animation">
+  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="250" alt="Coding Animation"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=goutamdebugs&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/goutamdebugs?tab=followers">
-    <img src="https://img.shields.io/github/followers/goutamdebugs?color=blue&label=Followers&style=for-the-badge" alt="GitHub Followers">
+  <a href="https://github.com/goutamdebugs">
+    <img src="https://komarev.com/ghpvc/?username=goutamdebugs&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
   </a>
+  <img src="https://img.shields.io/github/followers/goutamdebugs?label=Followers&style=social" alt="GitHub Followers"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-> *"Turning coffee into code, one component at a time ☕→💻"*
+I'm a **Computer Science Engineer specializing in AI & ML**, passionate about building scalable backend systems, modern web applications, and cross-platform mobile applications.
 
-I'm a passionate **B.Tech CSE (AI & ML) student** with a strong focus on modern web development. Currently honing my skills as a **Frontend Developer Intern at Tistasoft**, where I build responsive, performance-optimized applications using the MERN stack.
+I have professional internship experience working as a **Software Engineer**, where I worked on backend development, REST APIs, database management, authentication, authorization, and real-time communication.
 
-- 🔭 **Currently Building:** [Creative Showcase For Artists](https://creativeshowcaseforartist-1.onrender.com/) 🎨
-- 🌱 **Currently Learning:** Advanced React Patterns • GSAP Animations • Node.js Best Practices
-- 💬 **Ask Me About:** React.js, JavaScript, MERN Stack, UI/UX Design
-- 📫 **Reach Me At:** [goutam.debugs@gmail.com](mailto:goutam.debugs@gmail.com) ✉️
-- ⚡ **Fun Fact:** 🥉 Bronze medalist in Oil Pastel Art Competition!
+I enjoy understanding how systems work internally and building applications with clean architecture, maintainable code, and practical solutions.
 
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-  <a href="www.linkedin.com/in/goutam-maity-986243293" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://github.com/goutamdebugs" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://kaggle.com/goutamq" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
-  </a>
-  <a href="https://instagram.com/goutam_maitii" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="mailto:goutam.debugs@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</p>
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
+- 💼 **Experience:** Software Engineering Internship at SentientGeeks
+- ⚙️ **Backend:** Node.js, Express.js, TypeScript, PostgreSQL
+- 📱 **Mobile Development:** Flutter, Dart, Riverpod
+- 🌐 **Frontend:** React.js, JavaScript, Redux Toolkit
+- 🔥 **Database & Services:** PostgreSQL, Firebase, MongoDB
+- 🔄 **Real-time Communication:** Socket.IO
+- 📫 **Email:** goutam.debugs@gmail.com
+- 🌍 **Location:** West Bengal, India
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### **💻 Frontend Development**
+### 💻 Programming Languages
+
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://skillicons.dev/icons?i=ts,js,dart,python"/>
 </p>
 
-### **⚙️ Backend & Tools**
+### 🌐 Frontend Development
+
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
+  <img src="https://skillicons.dev/icons?i=react,html,css,redux,bootstrap"/>
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express"/>
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
+</p>
+
+- REST API Development
+- Authentication & Authorization
+- Role-Based Access Control (RBAC)
+- Permission-Based Access Control (PBAC)
+- Dependency Injection
+- Layered Architecture
+- Real-time Communication
+
+### 📱 Mobile App Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase"/>
+</p>
+
+- Flutter & Dart
+- Riverpod State Management
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Messaging
+- Local Notifications
+- API Integration
+
+### 🗄️ Database & ORM
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis"/>
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white"/>
+</p>
+
+- PostgreSQL
+- MongoDB
+- Firebase Firestore
+- Sequelize ORM
+- Database Migrations & Seeders
+- Relational Database Design
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux"/>
+</p>
+
+- Git & GitHub
+- VS Code
+- Postman
+- Docker (Fundamentals)
+- Swagger / OpenAPI
+- JWT Authentication
+
+---
+
+## 🚀 Featured Projects
+
+### 1. B2B Smart Vendor Negotiation
+
+**Backend Development**
+
+A backend system designed to manage vendor relationships and negotiation workflows.
+
+- REST API development using Node.js, Express.js and TypeScript.
+- PostgreSQL database integration with Sequelize ORM.
+- Role-Based and Permission-Based Access Control.
+- JWT authentication and refresh token handling.
+- Real-time communication using Socket.IO.
+- Vendor management and negotiation workflow APIs.
+- Dependency Injection and structured backend architecture.
+
+**Tech Stack:** Node.js · TypeScript · Express.js · PostgreSQL · Sequelize · Socket.IO
+
+🔗 [View Repository](https://github.com/goutamdebugs/B2B_Smart_Vendor_Negotiation)
+
+---
+
+### 2. Chat Application
+
+A real-time messaging application supporting both individual and group conversations.
+
+- One-to-one and group chat functionality.
+- Firebase Authentication.
+- Cloud Firestore for message storage.
+- Riverpod for state management.
+- Firebase Cloud Messaging for push notifications.
+- Local notifications and notification action handling.
+- Message synchronization and chat management.
+
+**Tech Stack:** Flutter · Dart · Riverpod · Firebase · Firestore · FCM
+
+🔗 [View Repository](https://github.com/goutamdebugs/chat-v2-popup)
+
+---
+
+### 3. Project Handover
+
+A backend-focused project built with Node.js and PostgreSQL.
+
+- REST API development.
+- Database integration using Sequelize ORM.
+- Backend application structure and modular development.
+- CRUD operations and data management.
+
+**Tech Stack:** Node.js · Express.js · TypeScript · PostgreSQL · Sequelize
+
+🔗 [View Repository](https://github.com/goutamdebugs/project-handover)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=goutamdebugs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=goutamdebugs&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=goutamdebugs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 🤝 Collaboration Interests
+## 🤝 Let's Connect
 
-- **👯 I'm looking to collaborate on:**
-  - MERN Stack projects
-  - Frontend-heavy applications (React, UI/UX, animations)
-  - Open-source web development projects
-
-- **🤝 I'm looking for help with:**
-  - Improving backend scalability & security
-  - Advanced animation techniques
-  - Machine learning integration with web apps
-
-- **👨‍💻 All my projects are available at:** [github.com/goutamdebugs](https://github.com/goutamdebugs)
-
----
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack | Status |
-|---------|-------------|------------|--------|
-| **Ai-interview-helper** | Platform for student for face to face interview with Ai | React, Node.js, MongoDB | processing|
-| **Creative Showcase** | Platform for artists to showcase work | React, Node.js, MongoDB | 90% ✅ Complete|
-| **University Website** | Responsive university portal | React, React Router | ✅ Complete |
-| **Restaurant System** | Full-stack management system | MERN Stack, Stripe | ✅ Complete |
-| **Interactive UI** | Animated web interface | React, GSAP | ✅ Complete |
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/goutam-maity-986243293">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/goutamdebugs">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:goutam.debugs@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://kaggle.com/goutamq">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <i>⚡ "Code is like humor. When you have to explain it, it's bad." - Cory House</i>
+  <i>"Great software is built with curiosity, consistency, and clean code."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
